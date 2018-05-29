@@ -17,3 +17,4 @@
 - https://medium.com/@nydiarra/secure-a-spring-boot-rest-api-with-json-web-token-reference-to-angular-integration-e57a25806c50
 - https://github.com/sdeleuze/spring-boot-kotlin-demo
 - https://blog.philipphauer.de/best-practices-unit-testing-kotlin/
+- http://alexsderkach.io/comparing-java-8-rxjava-reactor/
