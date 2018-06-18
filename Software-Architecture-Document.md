@@ -1,5 +1,3 @@
-# Software Architecture Document 😞
-
 # Inleiding
 
 Zie het “Analyse Document” voor een beschrijving van de requirements. 
