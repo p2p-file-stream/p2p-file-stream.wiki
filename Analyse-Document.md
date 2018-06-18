@@ -1,5 +1,3 @@
-# Analyse Document 📔
-
 # Inleiding
 
 Als Killerapp in het derde semester maak ik “Stream a File”, een file sharing applicatie zonder persistente opslag op een centrale server. Dit is een real-time, gedistribueerde applicatie, zoals vereist voor de Live Performance/Killerapp/Big Idea.
