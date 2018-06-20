@@ -27,6 +27,7 @@ The Desktop client is a TornadoFX application (uses JavaFX). It contains the Gra
 * Webhooks
 
 ## SonarQube
+[localhost:9000](http://localhost:9000/dashboard?id=com.github.p2p-file-stream%3Ap2p-file-stream)
 
 ## Documentation
 https://paper.dropbox.com/doc/Testplan-p2p-file-stream-oc7ZfN29XhiIBBuqxqIwE
