@@ -1,4 +1,3 @@
-## Modules
 This repo contains a multi-module Maven project. This diagram shows the dependencies:
 ```
 +---------------+      +------------+     +------------+
@@ -34,3 +33,9 @@ The Desktop client is a TornadoFX application (uses JavaFX). It contains the Gra
 
 * Multi-threading [files package](https://github.com/p2p-file-stream/p2p-file-stream/tree/master/desktop-client/src/main/kotlin/com/github/p2pfilestream/client/files)
 * [Testing](https://github.com/p2p-file-stream/p2p-file-stream/tree/master/desktop-client/src/test/kotlin/com/github/p2pfilestream/client/files)
+
+## Continuous integration
+* Github Pages https://www.p2p-file.stream/
+* [Travis CI](https://travis-ci.org/p2p-file-stream/p2p-file-stream)
+* [Jenkins](https://jenkins.coldab.ga/blue/organizations/jenkins/p2p-file-stream/activity)
+* Heroku
