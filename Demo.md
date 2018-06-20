@@ -37,5 +37,9 @@ The Desktop client is a TornadoFX application (uses JavaFX). It contains the Gra
 ## Continuous integration
 * Github Pages https://www.p2p-file.stream/
 * [Travis CI](https://travis-ci.org/p2p-file-stream/p2p-file-stream)
+  * Upload jar to release-tag
 * [Jenkins](https://jenkins.coldab.ga/blue/organizations/jenkins/p2p-file-stream/activity)
 * Heroku
+* Webhooks
+
+## SonarQube
